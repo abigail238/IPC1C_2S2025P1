@@ -139,9 +139,9 @@ public class GestionPersonaje {
 
 		for (int i = 0; i < personajes.length; i++) {
 
-			if (personajes[i] == null) { // == es para comparar y nuell es cuando no hay nada adentro
+			if (personajes[i] == null) {     // == es para comparar y nuell es cuando no hay nada adentro
 
-				personajes[i] = nuevoPersonaje; // if:si osea es una condicional
+				personajes[i] = nuevoPersonaje;    // if:si osea es una condicional
 				break;
 
 			}
@@ -175,16 +175,16 @@ public class GestionPersonaje {
 	{
 		System.out.println("estamos en listado de personajes");
 
-		for (int i=3; i>0; i--) {
+		for (int i=personajes.length-1; i>=0; i--) {
 
-			if (personajes[3] != null) {
+			if (personajes[i] != null) {
 
 				System.out.println("personaje: " + (i +1));
 
-				System.out.println("Nombre: " + personajes[3].nombre);
-				System.out.println("Arma: " + personajes[2].arma);
-				System.out.println("habilidades: " + personajes[1].habilidades);
-				System.out.println("poder: " + personajes[0].nivelDePoder);
+				System.out.println("Nombre: " + personajes[i].nombre);
+				System.out.println("Arma: " + personajes[i].arma);
+				System.out.println("habilidades: " + personajes[i].habilidades);
+				System.out.println("poder: " + personajes[i].nivelDePoder);
 
 			}
 		}
